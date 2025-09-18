@@ -1,0 +1,18 @@
+\begin{table}
+\centering
+\caption{Performance gaps for 目标函数值}
+\label{tab:ablation_objective_value}
+\begin{tabular}{lrrrrrr}
+\toprule
+Instance &  Rural-L &  Rural-M &  Rural-S &  Urban-L &  Urban-M &  Urban-S \\
+Variant           &          &          &          &          &          &          \\
+\midrule
+LNS-FixedWeights  &      9.6 &      9.0 &      8.3 &     10.1 &     11.6 &      8.7 \\
+LNS-RandomChoice  &     20.3 &     22.9 &     27.3 &     23.1 &     23.3 &     28.3 \\
+M-SIALNS (Full)   &      0.0 &      0.0 &      0.0 &      0.0 &      0.0 &      0.0 \\
+M-SIALNS-BasicOps &     30.5 &     36.8 &     34.3 &     38.9 &     30.3 &     33.6 \\
+M-SIALNS-NoCent   &      4.2 &      4.9 &      3.4 &      4.3 &      4.5 &      4.4 \\
+M-SIALNS-NoSim    &      7.9 &      6.8 &      5.1 &     17.3 &      5.4 &      7.3 \\
+\bottomrule
+\end{tabular}
+\end{table}

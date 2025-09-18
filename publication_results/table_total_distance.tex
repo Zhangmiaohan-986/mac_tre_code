@@ -1,0 +1,18 @@
+\begin{table}
+\centering
+\caption{Performance gaps for 总距离 (公里)}
+\label{tab:ablation_total_distance}
+\begin{tabular}{lrrrrrr}
+\toprule
+Instance &  Rural-L &  Rural-M &  Rural-S &  Urban-L &  Urban-M &  Urban-S \\
+Variant           &          &          &          &          &          &          \\
+\midrule
+LNS-FixedWeights  &     16.6 &     17.9 &     11.6 &     12.5 &     13.3 &     15.4 \\
+LNS-RandomChoice  &     32.4 &     27.1 &     39.3 &     34.5 &     34.3 &     29.1 \\
+M-SIALNS (Full)   &      0.0 &      0.0 &      0.0 &      0.0 &      0.0 &      0.0 \\
+M-SIALNS-BasicOps &     37.9 &     36.5 &     42.9 &     37.8 &     41.4 &     36.1 \\
+M-SIALNS-NoCent   &      7.7 &      7.8 &      5.6 &      7.4 &      6.7 &      7.4 \\
+M-SIALNS-NoSim    &      8.9 &      8.2 &     11.5 &     20.8 &     10.4 &     12.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

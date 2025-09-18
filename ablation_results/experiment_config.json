@@ -1,0 +1,101 @@
+{
+  "test_instances": {
+    "Rural-S": {
+      "type": "Rural",
+      "size": "Small",
+      "tasks": 100,
+      "vehicles": 2
+    },
+    "Rural-M": {
+      "type": "Rural",
+      "size": "Medium",
+      "tasks": 150,
+      "vehicles": 3
+    },
+    "Rural-L": {
+      "type": "Rural",
+      "size": "Large",
+      "tasks": 200,
+      "vehicles": 4
+    },
+    "Urban-S": {
+      "type": "Urban",
+      "size": "Small",
+      "tasks": 150,
+      "vehicles": 3
+    },
+    "Urban-M": {
+      "type": "Urban",
+      "size": "Medium",
+      "tasks": 225,
+      "vehicles": 4
+    },
+    "Urban-L": {
+      "type": "Urban",
+      "size": "Large",
+      "tasks": 300,
+      "vehicles": 5
+    }
+  },
+  "algorithm_variants": {
+    "M-SIALNS (Full)": {
+      "description": "完整的M-SIALNS算法（基准）",
+      "components": [
+        "similarity",
+        "centrality",
+        "adaptive",
+        "all_operators"
+      ],
+      "color": "#2E8B57"
+    },
+    "LNS-RandomChoice": {
+      "description": "随机选择算子，无自适应机制",
+      "components": [
+        "random_choice",
+        "no_adaptive"
+      ],
+      "color": "#FF6B6B"
+    },
+    "LNS-FixedWeights": {
+      "description": "固定权重的算子，无自适应",
+      "components": [
+        "fixed_weights",
+        "no_adaptive"
+      ],
+      "color": "#FF8C00"
+    },
+    "M-SIALNS-NoSim": {
+      "description": "移除基于相似性的算子",
+      "components": [
+        "centrality",
+        "adaptive",
+        "no_similarity"
+      ],
+      "color": "#9370DB"
+    },
+    "M-SIALNS-NoCent": {
+      "description": "移除基于中心性的算子",
+      "components": [
+        "similarity",
+        "adaptive",
+        "no_centrality"
+      ],
+      "color": "#20B2AA"
+    },
+    "M-SIALNS-BasicOps": {
+      "description": "仅保留最基础的随机/贪婪算子",
+      "components": [
+        "basic_operators",
+        "no_advanced"
+      ],
+      "color": "#DC143C"
+    }
+  },
+  "performance_metrics": {
+    "total_time": "总耗时 (秒)",
+    "total_distance": "总距离 (公里)",
+    "objective_value": "目标函数值",
+    "solution_quality": "解的质量评分"
+  },
+  "generation_time": "2025-08-07T14:56:17.979733"
+}

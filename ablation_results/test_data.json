@@ -1,0 +1,230 @@
+{
+  "Rural-S": {
+    "M-SIALNS (Full)": {
+      "total_time": 11.0,
+      "total_distance": 220.0,
+      "objective_value": 160.0,
+      "solution_quality": 100.0
+    },
+    "LNS-RandomChoice": {
+      "total_time": 15.123988261464199,
+      "total_distance": 306.37357211152727,
+      "objective_value": 203.71190306898245,
+      "solution_quality": 80.98658484197037
+    },
+    "LNS-FixedWeights": {
+      "total_time": 12.82162050448668,
+      "total_distance": 245.43187944739648,
+      "objective_value": 173.26466889734562,
+      "solution_quality": 93.66176145774935
+    },
+    "M-SIALNS-NoSim": {
+      "total_time": 12.628981210334025,
+      "total_distance": 245.38879835575653,
+      "objective_value": 168.09880557261988,
+      "solution_quality": 94.84954926080998
+    },
+    "M-SIALNS-NoCent": {
+      "total_time": 12.337843452440234,
+      "total_distance": 232.40143813047663,
+      "objective_value": 165.38183989506274,
+      "solution_quality": 92.91702254926717
+    },
+    "M-SIALNS-BasicOps": {
+      "total_time": 16.06933293451098,
+      "total_distance": 314.3169622438639,
+      "objective_value": 214.91112029827383,
+      "solution_quality": 64.36843710297062
+    }
+  },
+  "Rural-M": {
+    "M-SIALNS (Full)": {
+      "total_time": 16.5,
+      "total_distance": 330.0,
+      "objective_value": 240.0,
+      "solution_quality": 100.0
+    },
+    "LNS-RandomChoice": {
+      "total_time": 23.46911455258385,
+      "total_distance": 419.4049461022761,
+      "objective_value": 295.01147156484524,
+      "solution_quality": 78.66361843293691
+    },
+    "LNS-FixedWeights": {
+      "total_time": 19.727515473958107,
+      "total_distance": 388.9108067259695,
+      "objective_value": 261.5960853859003,
+      "solution_quality": 90.14234438413611
+    },
+    "M-SIALNS-NoSim": {
+      "total_time": 18.9319872308979,
+      "total_distance": 357.16643180987995,
+      "objective_value": 256.37432293369034,
+      "solution_quality": 90.85262061843646
+    },
+    "M-SIALNS-NoCent": {
+      "total_time": 17.873667564212855,
+      "total_distance": 355.893966818808,
+      "objective_value": 251.8350337587579,
+      "solution_quality": 96.0419867405823
+    },
+    "M-SIALNS-BasicOps": {
+      "total_time": 24.10522543827212,
+      "total_distance": 450.33476964331606,
+      "objective_value": 328.4215926362918,
+      "solution_quality": 66.60228740609402
+    }
+  },
+  "Rural-L": {
+    "M-SIALNS (Full)": {
+      "total_time": 22.0,
+      "total_distance": 440.0,
+      "objective_value": 320.0,
+      "solution_quality": 100.0
+    },
+    "LNS-RandomChoice": {
+      "total_time": 29.136968233317027,
+      "total_distance": 582.6816760673438,
+      "objective_value": 385.100432675687,
+      "solution_quality": 84.09320402078781
+    },
+    "LNS-FixedWeights": {
+      "total_time": 25.869315959520037,
+      "total_distance": 513.1509805115752,
+      "objective_value": 350.58737721743057,
+      "solution_quality": 90.2006802117781
+    },
+    "M-SIALNS-NoSim": {
+      "total_time": 25.162210091644173,
+      "total_distance": 479.2667980215616,
+      "objective_value": 345.3080124265398,
+      "solution_quality": 93.87566411680558
+    },
+    "M-SIALNS-NoCent": {
+      "total_time": 24.79344883572061,
+      "total_distance": 473.811721025645,
+      "objective_value": 333.426559864391,
+      "solution_quality": 96.60937117511558
+    },
+    "M-SIALNS-BasicOps": {
+      "total_time": 31.189367009028444,
+      "total_distance": 606.9348689196636,
+      "objective_value": 417.44727324513724,
+      "solution_quality": 64.87995496144896
+    }
+  },
+  "Urban-S": {
+    "M-SIALNS (Full)": {
+      "total_time": 16.5,
+      "total_distance": 330.0,
+      "objective_value": 240.0,
+      "solution_quality": 100.0
+    },
+    "LNS-RandomChoice": {
+      "total_time": 22.73263505597529,
+      "total_distance": 425.93177707280785,
+      "objective_value": 307.8897002196463,
+      "solution_quality": 78.5675332669359
+    },
+    "LNS-FixedWeights": {
+      "total_time": 19.438541940984177,
+      "total_distance": 380.90897074422224,
+      "objective_value": 260.8910906996972,
+      "solution_quality": 93.0219698075404
+    },
+    "M-SIALNS-NoSim": {
+      "total_time": 18.2484068496573,
+      "total_distance": 372.68363445390855,
+      "objective_value": 257.5601623389359,
+      "solution_quality": 90.99357840767087
+    },
+    "M-SIALNS-NoCent": {
+      "total_time": 17.824555746626974,
+      "total_distance": 354.5730681417029,
+      "objective_value": 250.5929152504686,
+      "solution_quality": 95.64503584020494
+    },
+    "M-SIALNS-BasicOps": {
+      "total_time": 25.64519214406362,
+      "total_distance": 449.1652102608375,
+      "objective_value": 320.60317748506253,
+      "solution_quality": 61.738035892876944
+    }
+  },
+  "Urban-M": {
+    "M-SIALNS (Full)": {
+      "total_time": 24.5,
+      "total_distance": 490.0,
+      "objective_value": 357.5,
+      "solution_quality": 100.0
+    },
+    "LNS-RandomChoice": {
+      "total_time": 36.07920678679041,
+      "total_distance": 658.3124123218255,
+      "objective_value": 440.82960438848215,
+      "solution_quality": 75.63558350286024
+    },
+    "LNS-FixedWeights": {
+      "total_time": 28.936906688203372,
+      "total_distance": 554.9339827793107,
+      "objective_value": 399.14171043779294,
+      "solution_quality": 91.37557471355213
+    },
+    "M-SIALNS-NoSim": {
+      "total_time": 28.688936975449604,
+      "total_distance": 540.7692656664677,
+      "objective_value": 376.65764828768835,
+      "solution_quality": 93.56622393611498
+    },
+    "M-SIALNS-NoCent": {
+      "total_time": 27.3919616845557,
+      "total_distance": 522.7507748042716,
+      "objective_value": 373.73741533667516,
+      "solution_quality": 94.46897798182195
+    },
+    "M-SIALNS-BasicOps": {
+      "total_time": 36.86139086397177,
+      "total_distance": 692.9242648493534,
+      "objective_value": 465.65873378110143,
+      "solution_quality": 61.61837140489956
+    }
+  },
+  "Urban-L": {
+    "M-SIALNS (Full)": {
+      "total_time": 32.5,
+      "total_distance": 650.0,
+      "objective_value": 475.0,
+      "solution_quality": 100.0
+    },
+    "LNS-RandomChoice": {
+      "total_time": 42.45428970696378,
+      "total_distance": 874.5500150982186,
+      "objective_value": 584.9319091011255,
+      "solution_quality": 80.08570691164702
+    },
+    "LNS-FixedWeights": {
+      "total_time": 40.324591040259804,
+      "total_distance": 731.2039948946768,
+      "objective_value": 522.7465944220962,
+      "solution_quality": 92.55551138543049
+    },
+    "M-SIALNS-NoSim": {
+      "total_time": 41.740391056771664,
+      "total_distance": 785.0036941388715,
+      "objective_value": 557.260555210723,
+      "solution_quality": 81.61221287254004
+    },
+    "M-SIALNS-NoCent": {
+      "total_time": 36.61075868505669,
+      "total_distance": 698.2583474015061,
+      "objective_value": 495.267335686849,
+      "solution_quality": 96.35730295093859
+    },
+    "M-SIALNS-BasicOps": {
+      "total_time": 50.723868499844244,
+      "total_distance": 895.6905807413885,
+      "objective_value": 659.896552428274,
+      "solution_quality": 68.09013362873476
+    }
+  }
+}

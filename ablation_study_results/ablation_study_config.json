@@ -1,0 +1,78 @@
+{
+  "destruction_operators": {
+    "Random": {
+      "name": "Air-ground Node Random Destruction Strategy",
+      "description": "Random destruction of air-ground nodes",
+      "color": "#FF6B6B",
+      "marker": "o",
+      "category": "Random"
+    },
+    "Similarity": {
+      "name": "Similarity Destruction Strategy based on High-frequency Conflicts",
+      "description": "Similarity-based destruction using high-frequency conflicts",
+      "color": "#4ECDC4",
+      "marker": "s",
+      "category": "Similarity"
+    },
+    "Worst": {
+      "name": "Worst Air-Ground Node Destruction Strategy",
+      "description": "Worst node removal strategy",
+      "color": "#45B7D1",
+      "marker": "^",
+      "category": "Worst"
+    }
+  },
+  "repair_operators": {
+    "Greedy": {
+      "name": "Insertion Strategy based on Greedy Strategy",
+      "description": "Greedy-based insertion strategy",
+      "color": "#96CEB4",
+      "marker": "D",
+      "category": "Greedy"
+    },
+    "Regret": {
+      "name": "Insertion Strategy based on Regret Value",
+      "description": "Regret-based insertion strategy",
+      "color": "#FFEAA7",
+      "marker": "v",
+      "category": "Regret"
+    },
+    "Noise": {
+      "name": "Noise-based Random Insertion Strategy",
+      "description": "Noise-based random insertion strategy",
+      "color": "#DDA0DD",
+      "marker": "p",
+      "category": "Noise"
+    }
+  },
+  "problem_sizes": {
+    "Small": {
+      "tasks": 50,
+      "vehicles": 2,
+      "drones": 3,
+      "nodes": 20,
+      "color": "#FF9999"
+    },
+    "Medium": {
+      "tasks": 100,
+      "vehicles": 3,
+      "drones": 4,
+      "nodes": 35,
+      "color": "#66B2FF"
+    },
+    "Large": {
+      "tasks": 200,
+      "vehicles": 4,
+      "drones": 5,
+      "nodes": 50,
+      "color": "#99FF99"
+    }
+  },
+  "experiment_runs": 30,
+  "generation_time": "2025-08-07T16:13:26.890940",
+  "visualization_types": [
+    "3D Surface Plots (Small/Medium/Large)",
+    "Comprehensive Bar-Line Plot",
+    "Operator Performance Analysis"
+  ]
+}

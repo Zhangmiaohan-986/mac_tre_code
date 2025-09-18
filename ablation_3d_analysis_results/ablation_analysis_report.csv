@@ -1,0 +1,13 @@
+﻿Scale,Scale_Description,Operator,Operator_Description,Destroy_Operator,Repair_Operator,Mean_Objective_Value,Std_Objective_Value,Min_Objective_Value,Max_Objective_Value,Num_Samples
+Small,小规模场景,Random-Random,随机破坏-随机修复,Random Destroy,Random Repair,144.14960694389947,4.026009635193372,133.2466204643066,154.3614992928162,400
+Small,小规模场景,Worst-Random,最差破坏-随机修复,Worst Destroy,Random Repair,134.11564277269616,3.1698179878230808,126.02361126499763,144.0874491420861,400
+Small,小规模场景,Random-Greedy,随机破坏-贪婪修复,Random Destroy,Greedy Repair,127.33807290802157,2.6677847378029633,120.11741676092963,135.04483245596802,400
+Small,小规模场景,Worst-Greedy,最差破坏-贪婪修复,Worst Destroy,Greedy Repair,117.2468053893511,3.1252283267909013,110.02611034532094,125.38175319126047,400
+Medium,中等规模场景,Random-Random,随机破坏-随机修复,Random Destroy,Random Repair,296.01746803230765,7.841678299704228,276.2901347844961,314.7503975851881,400
+Medium,中等规模场景,Worst-Random,最差破坏-随机修复,Worst Destroy,Random Repair,275.2588275350678,6.32245891234682,257.3525365698931,294.3125840013494,400
+Medium,中等规模场景,Random-Greedy,随机破坏-贪婪修复,Random Destroy,Greedy Repair,260.9644559423525,5.230850029111505,248.1572903705894,273.9788364645181,400
+Medium,中等规模场景,Worst-Greedy,最差破坏-贪婪修复,Worst Destroy,Greedy Repair,240.11977028470506,6.387286013460815,222.71988201249212,259.92051950609726,400
+Large,大规模场景,Random-Random,随机破坏-随机修复,Random Destroy,Random Repair,605.8002585217672,16.560098245300868,563.3412071607698,655.4080797853426,400
+Large,大规模场景,Worst-Random,最差破坏-随机修复,Worst Destroy,Random Repair,563.2520281308867,12.479937777326404,529.700429774946,609.4483292014805,400
+Large,大规模场景,Random-Greedy,随机破坏-贪婪修复,Random Destroy,Greedy Repair,532.745361789133,10.697627968317041,499.0999523997999,564.5018061372259,400
+Large,大规模场景,Worst-Greedy,最差破坏-贪婪修复,Worst Destroy,Greedy Repair,491.7622293308565,11.486254381091713,461.9942132923086,524.2502194769539,400
