@@ -1,0 +1,18 @@
+\begin{table}
+\centering
+\caption{Performance gaps for 总耗时 (秒)}
+\label{tab:ablation_total_time}
+\begin{tabular}{lrrrrrr}
+\toprule
+Instance &  Rural-L &  Rural-M &  Rural-S &  Urban-L &  Urban-M &  Urban-S \\
+Variant           &          &          &          &          &          &          \\
+\midrule
+LNS-FixedWeights  &     17.6 &     19.6 &     16.6 &     24.1 &     18.1 &     17.8 \\
+LNS-RandomChoice  &     32.4 &     42.2 &     37.5 &     30.6 &     47.3 &     37.8 \\
+M-SIALNS (Full)   &      0.0 &      0.0 &      0.0 &      0.0 &      0.0 &      0.0 \\
+M-SIALNS-BasicOps &     41.8 &     46.1 &     46.1 &     56.1 &     50.5 &     55.4 \\
+M-SIALNS-NoCent   &     12.7 &      8.3 &     12.2 &     12.6 &     11.8 &      8.0 \\
+M-SIALNS-NoSim    &     14.4 &     14.7 &     14.8 &     28.4 &     17.1 &     10.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
